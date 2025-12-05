@@ -1,0 +1,16 @@
+{
+  "heading": "Sci_G10Aus_Introduction To DNA",
+  "topics": [
+    {
+      "heading": "Introduction To DNA",
+      "questions": [
+        {
+          "questionNo": 1,
+          "question": "What are nucleotides? Describe the three main components of a nucleotide and explain the role of each component in the structure of a nucleotide.",
+          "text_area": "",
+          "answer": ["Nucleotides are the structural units of nucleic acids. Many nucleotides join together to form a long chain, which ultimately forms DNA or RNA. Each nucleotide is made up of three main components, and each component plays an important role in the overall structure of a nucleotide.<br><b>1. Nitrogenous Base:</b> They are nitrogen-containing compounds that form an important part of nucleotides.<br>These bases are classified into two major groups:<br><b>Purines:</b> They are larger nitrogenous bases that contain two rings in their structure made up of carbon and nitrogen atoms. <br>Purines include Adenine (A) and Guanine (G). <br><b>Pyrimidines:</b> They are smaller nitrogenous bases that contain only a single ring in their structure. <br>Pyrimidines include Cytosine (C), Thymine (T), and Uracil (U).<br><br><b>2. Pentose Sugar:</b> It is a carbon-containing compound that contributes to the backbone of DNA and RNA. There are mainly two types of pentose sugars:<br><b>Ribose sugar (C<sub>5</sub>H<sub>10</sub>O<sub>5</sub>):</b> It helps to form RNA.<br><b>Deoxyribose sugar (C<sub>5</sub>H<sub>10</sub>O<sub>4</sub>):</b> It helps to form DNA.<br><br><b>3. Phosphate Group:</b> It is a molecule made up of phosphorus and oxygen, and it also contributes to the backbone of DNA.<br>The phosphate group acts as a connecting link between two nucleotides by joining the sugar of one nucleotide to the sugar of the next. In this way, it helps to form the long chain of DNA and RNA and also gives stability to their structure."]
+        }
+      ]
+    }
+  ]
+}
